@@ -1,0 +1,11 @@
+letterGrade,minMarks,maxMarks,gradePoint,description
+A,90.00,100.00,4.00,Excellent
+A-,85.00,89.99,3.70,Very Good
+B+,80.00,84.99,3.30,Good Plus
+B,75.00,79.99,3.00,Good
+B-,70.00,74.99,2.70,Above Average
+C+,65.00,69.99,2.30,Satisfactory Plus
+C,60.00,64.99,2.00,Satisfactory
+C-,55.00,59.99,1.70,Marginal Pass
+D,50.00,54.99,1.00,Minimum Pass
+F,0.00,49.99,0.00,Fail
