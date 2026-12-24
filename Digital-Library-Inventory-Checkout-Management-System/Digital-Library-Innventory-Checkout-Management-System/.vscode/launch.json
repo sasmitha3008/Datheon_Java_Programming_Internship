@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Digital Library System",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "Digital-Library-Innventory-Checkout-Management-System",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}

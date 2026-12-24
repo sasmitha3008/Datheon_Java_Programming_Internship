@@ -1,0 +1,9 @@
+id,bookId,memberId,bookTitleSnapshot,memberNameSnapshot,checkoutDate,dueDate,returnDate,status,fineAmount,finePaid
+TX-0001,BK-0008,MB-0001,Designing Data-Intensive Applications,Aarav Patel,2026-11-01,2026-11-22,2026-11-20,RETURNED,0.00,0.00
+TX-0002,BK-0009,MB-0004,Atomic Habits,Sophia Nguyen,2026-11-05,2026-12-03,2026-12-01,RETURNED,0.00,0.00
+TX-0003,BK-0010,MB-0002,The Art of Electronics,Maya Fernando,2026-10-20,2026-11-19,2026-11-18,RETURNED,0.00,0.00
+TX-0004,BK-0001,MB-0001,Clean Code,Aarav Patel,2026-12-14,2027-01-04,,CHECKED_OUT,0.00,0.00
+TX-0005,BK-0003,MB-0002,The Pragmatic Programmer,Maya Fernando,2026-12-10,2027-01-09,,CHECKED_OUT,0.00,0.00
+TX-0006,BK-0006,MB-0004,Computer Networking: A Top-Down Approach,Sophia Nguyen,2026-12-16,2027-01-13,,CHECKED_OUT,0.00,0.00
+TX-0007,BK-0002,MB-0003,Introduction to Algorithms,Daniel Perera,2026-12-03,2026-12-17,,CHECKED_OUT,0.00,0.00
+TX-0008,BK-0004,MB-0005,Database System Concepts,Ethan Brooks,2026-11-29,2026-12-20,,CHECKED_OUT,0.00,0.00

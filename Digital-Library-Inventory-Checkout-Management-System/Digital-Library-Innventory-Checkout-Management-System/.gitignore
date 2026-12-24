@@ -1,0 +1,18 @@
+# Compiled bytecode
+bin/
+*.class
+
+# Runtime test artifacts
+test-bin/
+
+# IDE metadata
+.settings/
+.classpath
+.project
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Optional: uncomment if you do not want local CSV data committed
+# data/

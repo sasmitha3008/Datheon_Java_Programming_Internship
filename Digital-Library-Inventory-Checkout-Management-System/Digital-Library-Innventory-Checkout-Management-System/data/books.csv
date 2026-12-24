@@ -1,0 +1,11 @@
+id,title,author,isbn,category,publisher,publicationYear,totalCopies,availableCopies,shelfLocation,createdDate
+BK-0001,Clean Code,Robert C. Martin,978-0-13-235088-4,Software Engineering,Prentice Hall,2008,4,3,SE-A1,2026-08-26
+BK-0002,Introduction to Algorithms,Thomas H. Cormen,978-0-262-03384-8,Computer Science,MIT Press,2009,3,2,CS-B2,2026-08-31
+BK-0003,The Pragmatic Programmer,David Thomas & Andrew Hunt,978-0-13-595705-9,Software Engineering,Addison-Wesley,2019,3,2,SE-A2,2026-09-05
+BK-0004,Database System Concepts,Abraham Silberschatz,978-0-07-802215-9,Databases,McGraw-Hill,2019,2,1,DB-C1,2026-09-10
+BK-0005,Artificial Intelligence: A Modern Approach,Stuart Russell & Peter Norvig,978-0-13-461099-3,Artificial Intelligence,Pearson,2020,3,3,AI-D1,2026-09-15
+BK-0006,Computer Networking: A Top-Down Approach,James Kurose & Keith Ross,978-0-13-359414-0,Networking,Pearson,2017,2,1,NW-E1,2026-09-20
+BK-0007,Operating System Concepts,Abraham Silberschatz,978-1-119-80036-1,Operating Systems,Wiley,2018,3,3,OS-F2,2026-09-25
+BK-0008,Designing Data-Intensive Applications,Martin Kleppmann,978-1-4493-7332-0,Databases,O'Reilly Media,2017,2,2,DB-C3,2026-09-30
+BK-0009,Atomic Habits,James Clear,978-0-7352-1129-2,Self-Development,Avery,2018,4,4,SD-G1,2026-10-05
+BK-0010,The Art of Electronics,Paul Horowitz & Winfield Hill,978-0-521-80926-9,Electrical Engineering,Cambridge Univ. Press,2015,2,2,EE-H1,2026-10-10
